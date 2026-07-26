@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul, ol {
+  list-style: none; // Limpia los puntitos de los menús
+}
+
+a {
+  text-decoration: none; // Quita el subrayado azul por defecto de los enlaces
+  color: inherit;        // Hace que el enlace herede el color de su contenedor padre
+}
+
+button {
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+}

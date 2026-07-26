@@ -1,0 +1,12 @@
+@use '../abstracts/variables' as *;
+
+@use 'animations';
+@use 'reset';
+@use 'typography';
+
+body {
+  font-family: $font-primary;
+  background-color: $color-background;
+  color: $color-primary;
+  min-height: 100vh;
+}

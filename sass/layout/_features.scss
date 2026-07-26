@@ -1,0 +1,56 @@
+@use '../abstracts/variables' as *;
+
+.features {
+  margin-top: -125px;  
+  margin-left: 80px;
+
+  // El contenedor blanco flotante
+  &__container {
+    display: inline-flex;
+    padding: 32px;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 72px;
+
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.80);
+    backdrop-filter: blur(8px);
+  }
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+
+  // El círculo que envuelve al icono verde
+  &__icon {
+    width: 72px;
+    height: 72px;
+
+    img {
+      width: 56px; // Ajusta el tamaño del SVG/icono dentro del círculo
+      height: 56px;
+    }
+  }
+
+  // El número grande (15+, 25+, 100%)
+  &__number {
+    font-size: 36px;
+    font-weight: 500;
+    line-height: normal;
+  }
+
+  // El texto descriptivo de abajo
+  &__text {
+    width: 140px;
+
+    font-size: 18px;
+    font-weight: 400;
+    color: $color-text-muted;
+    line-height: normal;
+    text-align: center;
+  }
+}

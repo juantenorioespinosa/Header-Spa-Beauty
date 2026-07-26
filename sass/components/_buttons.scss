@@ -1,0 +1,77 @@
+@use 'sass:color';
+@use '../abstracts/variables' as *;
+
+// Estilo base para todos los botones tipo bloque/enlace
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-family: $font-primary;
+  transition: all 0.3s ease;
+  text-decoration: none; // Evita el subrayado de los enlaces
+  white-space: nowrap;
+
+  // 1. Variante específica para el Sign Up del Header
+  &--primary-nav {
+    background-color: $color-primary; // El azul oscuro
+    color: $color-white;              // Texto blanco
+    padding: 12px 28px;              
+    border-radius: 100px;             // Bordes totalmente redondeados tipo píldora
+    font-size: 14px;
+
+    &:hover {
+      background-color: $color-secondary; // Cambia a verde agua al pasar el ratón
+      color: $color-primary;              // El texto pasa a azul oscuro
+      transform: translateY(-2px);        // Un pequeño efecto de elevación sutil
+    }
+  }
+
+
+// --- 2. BOTÓN "BOOK NOW" (Principal del Hero) ---
+  &--primary {
+    background-color: $color-primary;
+    color: $color-white;
+    padding: 16px 32px;
+    border-radius: 32px;
+    font-size: 18px;
+
+    &:hover {
+      background-color: color.adjust(#264065, $lightness: 10%); // Se aclara un poco el azul al pasar el ratón
+      transform: translateY(-2px);
+    }
+  }
+
+  // --- 3. BOTÓN "WATCH VIDEO" (Con el icono Play) ---
+  &--video {
+    background: transparent;
+    color: $color-primary;
+    gap: 16px;                // Separación horizontal entre el círculo del icono y el texto
+    font-size: 18px;
+    padding: 10px 20px;
+
+    // El circulito blanco que envuelve al triángulo SVG
+    .btn__icon-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: $color-white;
+      color: $color-primary;  // El color del triángulo del SVG gracias a 'currentColor'
+      width: 48px;            // Ancho del círculo
+      height: 48px;           // Alto del círculo
+      border-radius: 50%;     // Lo hace perfectamente circular
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); // Sombras sutiles
+      transition: transform 0.3s ease;
+    }
+
+    &:hover {
+      color: $color-secondary; // El texto cambia de color al pasar el ratón
+      
+      .btn__icon-wrapper {
+        transform: scale(1.1); // El circulito del play se agranda un poco de forma interactiva
+        background-color: $color-primary;
+        color: $color-white;
+      }
+    }
+  }
+}
