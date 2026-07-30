@@ -10,7 +10,9 @@
   "author": "",
   "scripts": {
   "dev": "vite",
-  "build": "vite build"
+  "build": "vite build",
+  "preview": "vite preview",
+  "deploy": "vite build --base=/Header-Spa-Beauty/ --outDir docs"
 },
   "devDependencies": {
     "copy-webpack-plugin": "^11.0.0",
